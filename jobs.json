@@ -1,0 +1,546 @@
+[
+  {
+    "id": "generic-flipper-up-01",
+    "folder": "generic",
+    "type": "flipper",
+    "duration": 2,
+    "label": "Generic flipper UP — coil slap, bat rises",
+    "prompt": "Short pinball flipper UP sound, electromagnetic coil thunk then rubber bat slap, mechanical arcade cabinet, close mic, dry and punchy, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-flipper-up-02",
+    "folder": "generic",
+    "type": "flipper",
+    "duration": 2,
+    "label": "Generic flipper UP — brighter alternate",
+    "prompt": "Short pinball flipper UP, brighter higher solenoid click then tight rubber slap, slightly thinner than a heavy coil, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-flipper-down-01",
+    "folder": "generic",
+    "type": "flipper",
+    "duration": 2,
+    "label": "Generic flipper DOWN — bat returns to rest",
+    "prompt": "Short pinball flipper return DOWN to rest, spring unwind and rubber settle on the stop, mechanical arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-bumper-hit-01",
+    "folder": "generic",
+    "type": "bumper",
+    "duration": 2,
+    "label": "Generic pop bumper hit — classic plastic pop",
+    "prompt": "Classic pinball pop bumper hit, plastic cap pop plus solenoid kick, bright arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-bumper-hit-02",
+    "folder": "generic",
+    "type": "bumper",
+    "duration": 2,
+    "label": "Generic pop bumper hit — deeper solenoid",
+    "prompt": "Deeper pinball pop bumper hit, heavier solenoid, slight metallic ring, arcade cabinet, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-bumper-hit-03",
+    "folder": "generic",
+    "type": "bumper",
+    "duration": 2,
+    "label": "Generic pop bumper hit — bright ring",
+    "prompt": "Bright pinball pop bumper, snappy plastic pop with a short bell-like ring, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-slingshot-01",
+    "folder": "generic",
+    "type": "slingshot",
+    "duration": 2,
+    "label": "Generic slingshot kicker",
+    "prompt": "Pinball slingshot rubber kicker, fast side kick, wood rail rattle, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-slingshot-02",
+    "folder": "generic",
+    "type": "slingshot",
+    "duration": 2,
+    "label": "Generic slingshot kicker — harder snap",
+    "prompt": "Harder pinball slingshot, rubber band snap and kicker thud, wood cabinet rattle, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-plunger-launch-01",
+    "folder": "generic",
+    "type": "plunger",
+    "duration": 2,
+    "label": "Generic plunger / shooter launch",
+    "prompt": "Pinball plunger spring launch, steel ball fired up shooter lane, metal rail, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-plunger-launch-02",
+    "folder": "generic",
+    "type": "plunger",
+    "duration": 2,
+    "label": "Generic plunger launch — full power",
+    "prompt": "Full-power pinball plunger, strong spring release, steel ball racing the shooter lane, metal scrape, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-drain-01",
+    "folder": "generic",
+    "type": "drain",
+    "duration": 3,
+    "label": "Generic ball drain",
+    "prompt": "Pinball ball drain, steel ball falling through the hole, dull thud and roll into the trough, slightly sad arcade, no voice, 3 seconds"
+  },
+  {
+    "id": "generic-drain-02",
+    "folder": "generic",
+    "type": "drain",
+    "duration": 3,
+    "label": "Generic ball drain — outlane",
+    "prompt": "Pinball outlane drain, ball slipping the outlane then dropping, hollow cabinet thud, arcade, no voice, 3 seconds"
+  },
+  {
+    "id": "generic-rollover-01",
+    "folder": "generic",
+    "type": "rollover",
+    "duration": 1,
+    "label": "Generic rollover switch / lane",
+    "prompt": "Tiny pinball rollover switch click, ball rolling over a wire, short bright tick, arcade, no music, 1 second"
+  },
+  {
+    "id": "generic-standup-target-01",
+    "folder": "generic",
+    "type": "target",
+    "duration": 2,
+    "label": "Generic standup target hit",
+    "prompt": "Pinball standup target hit, plastic target clack, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-drop-target-01",
+    "folder": "generic",
+    "type": "target",
+    "duration": 2,
+    "label": "Generic drop target — bank drop",
+    "prompt": "Pinball drop target dropping, plastic bank clack then reset click, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-spinner-01",
+    "folder": "generic",
+    "type": "spinner",
+    "duration": 2,
+    "label": "Generic spinner / gate whir",
+    "prompt": "Pinball spinner gate whirling, metal vanes ticking rapidly then slowing, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-ramp-enter-01",
+    "folder": "generic",
+    "type": "ramp",
+    "duration": 2,
+    "label": "Generic plastic ramp enter",
+    "prompt": "Pinball steel ball entering a plastic ramp, hollow plastic rumble, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-saucer-kickout-01",
+    "folder": "generic",
+    "type": "saucer",
+    "duration": 2,
+    "label": "Generic saucer / kickout hole",
+    "prompt": "Pinball saucer catch then kickout, ball drops in a hole then solenoid pops it out, arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-knocker-01",
+    "folder": "generic",
+    "type": "knocker",
+    "duration": 2,
+    "label": "Generic knocker (extra ball / credit)",
+    "prompt": "Vintage pinball knocker, loud cabinet knock for extra ball, wood cabinet, arcade, no music, 2 seconds"
+  },
+  {
+    "id": "generic-chime-01",
+    "folder": "generic",
+    "type": "chime",
+    "duration": 3,
+    "label": "Generic score chime",
+    "prompt": "Classic electro-mechanical pinball score chime, ding ding, brass bells, arcade, no voice, 3 seconds"
+  },
+  {
+    "id": "generic-tilt-01",
+    "folder": "generic",
+    "type": "tilt",
+    "duration": 3,
+    "label": "Generic tilt warning",
+    "prompt": "Pinball TILT warning, harsh buzzer and clunk, arcade cabinet, no voice, 3 seconds"
+  },
+  {
+    "id": "generic-extra-ball-01",
+    "folder": "generic",
+    "type": "award",
+    "duration": 3,
+    "label": "Generic extra ball award",
+    "prompt": "Pinball extra ball award, knocker plus a short triumphant chime, arcade, no voice, no lyrics, 3 seconds"
+  },
+  {
+    "id": "generic-multiball-01",
+    "folder": "generic",
+    "type": "award",
+    "duration": 4,
+    "label": "Generic multiball start",
+    "prompt": "Pinball multiball start stinger, several balls released, chaotic mechanical kicks and a rising arcade fanfare, no lyrics, no voice, 4 seconds"
+  },
+  {
+    "id": "generic-jackpot-01",
+    "folder": "generic",
+    "type": "award",
+    "duration": 4,
+    "label": "Generic jackpot",
+    "prompt": "Pinball jackpot hit, bright arcade fanfare and bells, triumphant, no lyrics, no voice, 4 seconds"
+  },
+  {
+    "id": "generic-ball-save-01",
+    "folder": "generic",
+    "type": "award",
+    "duration": 2,
+    "label": "Generic ball save / kickback",
+    "prompt": "Pinball ball save kickback, outlane kicker fires the ball back onto the playfield, arcade, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-game-over-01",
+    "folder": "generic",
+    "type": "ui",
+    "duration": 3,
+    "label": "Generic game over",
+    "prompt": "Pinball GAME OVER sting, descending tones and a final cabinet clunk, arcade, no voice, 3 seconds"
+  },
+  {
+    "id": "generic-coin-credit-01",
+    "folder": "generic",
+    "type": "ui",
+    "duration": 2,
+    "label": "Generic coin / credit insert",
+    "prompt": "Arcade coin drop into a pinball credit slot, metal coin clink then credit ding, no voice, 2 seconds"
+  },
+  {
+    "id": "generic-ball-roll-loop-01",
+    "folder": "generic",
+    "type": "ball",
+    "duration": 4,
+    "label": "Generic ball roll loop — steel on wood",
+    "prompt": "Seamless looping pinball steel ball rolling on a wooden playfield, light rumble, constant motion, no hits, no music, no voice, game loop, 4 seconds"
+  },
+  {
+    "id": "old-pinnie-flipper-01",
+    "folder": "old-pinnie",
+    "type": "flipper",
+    "duration": 2,
+    "label": "Old Pinnie flipper — brass pub machine",
+    "prompt": "Warm vintage 1970s pub pinball flipper, brass rails, burgundy wood cabinet, slightly worn solenoid, Queensland pub arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "old-pinnie-bumper-01",
+    "folder": "old-pinnie",
+    "type": "bumper",
+    "duration": 2,
+    "label": "Old Pinnie bumper — brass and burgundy",
+    "prompt": "Vintage pub pinball bumper pop, warm wood and brass, slightly dusty solenoid, classic Australian pub machine, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "old-pinnie-slingshot-01",
+    "folder": "old-pinnie",
+    "type": "slingshot",
+    "duration": 2,
+    "label": "Old Pinnie slingshot — worn rubber",
+    "prompt": "Vintage pub pinball slingshot, worn rubber and wood rail, warm cabinet, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "old-pinnie-plunger-01",
+    "folder": "old-pinnie",
+    "type": "plunger",
+    "duration": 2,
+    "label": "Old Pinnie plunger launch",
+    "prompt": "Vintage pinball plunger launch in a wood and brass cabinet, steel ball up the lane, pub arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "old-pinnie-drain-01",
+    "folder": "old-pinnie",
+    "type": "drain",
+    "duration": 3,
+    "label": "Old Pinnie drain",
+    "prompt": "Vintage pinball drain, ball lost in a burgundy wood cabinet, hollow thud, pub at night, no voice, 3 seconds"
+  },
+  {
+    "id": "old-pinnie-chime-01",
+    "folder": "old-pinnie",
+    "type": "chime",
+    "duration": 3,
+    "label": "Old Pinnie score chime — brass bells",
+    "prompt": "Warm electro-mechanical pinball chimes, brass bells in a burgundy pub machine, three dings, no voice, 3 seconds"
+  },
+  {
+    "id": "old-pinnie-knocker-01",
+    "folder": "old-pinnie",
+    "type": "knocker",
+    "duration": 2,
+    "label": "Old Pinnie knocker — extra ball in the pub",
+    "prompt": "Vintage pub pinball knocker, wood cabinet knock, brass hardware rattle, extra ball, no voice, 2 seconds"
+  },
+  {
+    "id": "old-pinnie-rollover-01",
+    "folder": "old-pinnie",
+    "type": "rollover",
+    "duration": 1,
+    "label": "Old Pinnie rollover lane",
+    "prompt": "Vintage pinball rollover wire click, warm wood cabinet, short tick, no music, no voice, 1 second"
+  },
+  {
+    "id": "front-glass-flipper-01",
+    "folder": "front-glass",
+    "type": "flipper",
+    "duration": 2,
+    "label": "Front Glass flipper — gold rails, wine felt",
+    "prompt": "Elegant pinball flipper, gold metal rails, wine-red felt, glassy sharp coil slap, classy showpiece cabinet, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "front-glass-bumper-01",
+    "folder": "front-glass",
+    "type": "bumper",
+    "duration": 2,
+    "label": "Front Glass bumper — gold and wine",
+    "prompt": "Glassy pinball bumper hit, gold and wine cabinet, bright pop with a glass-like ring, elegant arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "front-glass-plunger-01",
+    "folder": "front-glass",
+    "type": "plunger",
+    "duration": 2,
+    "label": "Front Glass plunger launch",
+    "prompt": "Polished pinball plunger launch, gold shooter, wine felt cabinet, steel ball, classy arcade, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "front-glass-drain-01",
+    "folder": "front-glass",
+    "type": "drain",
+    "duration": 3,
+    "label": "Front Glass drain",
+    "prompt": "Elegant pinball drain under thick glass, gold rails, wine felt, hollow refined thud, no voice, 3 seconds"
+  },
+  {
+    "id": "front-glass-glass-tap-01",
+    "folder": "front-glass",
+    "type": "glass",
+    "duration": 2,
+    "label": "Front Glass — finger tap on playfield glass",
+    "prompt": "Finger tap on thick pinball playfield glass, wine-felt machine under glass, short crystal tap, no voice, 2 seconds"
+  },
+  {
+    "id": "front-glass-gold-rail-01",
+    "folder": "front-glass",
+    "type": "rail",
+    "duration": 2,
+    "label": "Front Glass gold rail rattle",
+    "prompt": "Steel pinball hitting a gold metal rail, bright metallic rattle, wine cabinet, no music, no voice, 2 seconds"
+  },
+  {
+    "id": "front-glass-gls-lamp-01",
+    "folder": "front-glass",
+    "type": "lamp",
+    "duration": 2,
+    "label": "Front Glass G-L-S lamp rollover",
+    "prompt": "Pinball rolling over a letter lamp insert, glassy ding, gold and wine showpiece, G L S lane, no voice, 2 seconds"
+  },
+  {
+    "id": "front-glass-chime-01",
+    "folder": "front-glass",
+    "type": "chime",
+    "duration": 3,
+    "label": "Front Glass score chime — crystal",
+    "prompt": "Crystal-like pinball score chime, gold bells, wine cabinet, elegant three-note ding, no voice, 3 seconds"
+  },
+  {
+    "id": "grok-special-flipper-01",
+    "folder": "grok-special",
+    "type": "flipper",
+    "duration": 2,
+    "label": "Grok Special flipper — void felt, starlight rails",
+    "prompt": "Sci-fi pinball flipper, void-black felt, starlight metal rails, digital coil with a cosmic whoosh under a mechanical slap, arcade, no voice, 2 seconds"
+  },
+  {
+    "id": "grok-special-bumper-01",
+    "folder": "grok-special",
+    "type": "bumper",
+    "duration": 2,
+    "label": "Grok Special bumper — starlight pop",
+    "prompt": "Sci-fi pinball bumper, starlight sparkle pop, deep space arcade cabinet, mechanical plus a tiny digital chime, no voice, 2 seconds"
+  },
+  {
+    "id": "grok-special-drain-01",
+    "folder": "grok-special",
+    "type": "drain",
+    "duration": 3,
+    "label": "Grok Special drain — void swallow",
+    "prompt": "Sci-fi pinball drain, ball falling into a void, low whoosh and dull thud, starlight arcade, no voice, 3 seconds"
+  },
+  {
+    "id": "grok-special-jackpot-01",
+    "folder": "grok-special",
+    "type": "award",
+    "duration": 5,
+    "label": "Grok Special jackpot / 42 stinger",
+    "prompt": "Short sci-fi pinball jackpot stinger, mysterious digital bells, void and starlight, the number forty-two as tones not speech, triumphant but weird, no lyrics, no voice, 5 seconds"
+  },
+  {
+    "id": "grok-special-ask-lamp-01",
+    "folder": "grok-special",
+    "type": "lamp",
+    "duration": 2,
+    "label": "Grok Special ASK lamp rollover",
+    "prompt": "Sci-fi pinball rolling over ASK letter lamps, three digital ticks, starlight inserts, void felt, no voice, 2 seconds"
+  },
+  {
+    "id": "grok-special-saucer-01",
+    "folder": "grok-special",
+    "type": "saucer",
+    "duration": 2,
+    "label": "Grok Special saucer / hub kickout",
+    "prompt": "Sci-fi pinball saucer catch and kickout, cosmic whoosh then mechanical pop, starlight hub, no voice, 2 seconds"
+  },
+  {
+    "id": "grok-special-void-whoosh-01",
+    "folder": "grok-special",
+    "type": "fx",
+    "duration": 3,
+    "label": "Grok Special void whoosh (mode start)",
+    "prompt": "Short cosmic void whoosh for a sci-fi pinball mode start, starlight sparkle, no voice, no lyrics, 3 seconds"
+  },
+  {
+    "id": "grok-special-skill-shot-01",
+    "folder": "grok-special",
+    "type": "award",
+    "duration": 3,
+    "label": "Grok Special skill shot",
+    "prompt": "Sci-fi pinball skill shot award, rising digital chime and a starlight sparkle, no voice, no lyrics, 3 seconds"
+  },
+  {
+    "id": "judgment-flipper-01",
+    "folder": "judgment",
+    "type": "flipper",
+    "duration": 2,
+    "label": "Judgment flipper — 1991 war machine",
+    "prompt": "Heavy industrial pinball flipper, dirty steel, 1990s war-machine cabinet, loud solenoid, oily metal, no music, no celebrity voice, 2 seconds"
+  },
+  {
+    "id": "judgment-bumper-01",
+    "folder": "judgment",
+    "type": "bumper",
+    "duration": 2,
+    "label": "Judgment bumper — skull pop",
+    "prompt": "Industrial pinball bumper, heavy metal pop, red-alert arcade, skull toy hit, no celebrity voice, no music, 2 seconds"
+  },
+  {
+    "id": "judgment-cannon-01",
+    "folder": "judgment",
+    "type": "cannon",
+    "duration": 3,
+    "label": "Judgment cannon / VUK fire",
+    "prompt": "Pinball cannon or vertical up-kicker fire, compressed air and steel, industrial war-machine table, no voice, 3 seconds"
+  },
+  {
+    "id": "judgment-drain-01",
+    "folder": "judgment",
+    "type": "drain",
+    "duration": 3,
+    "label": "Judgment drain — terminated",
+    "prompt": "Harsh industrial pinball drain, steel ball lost, low alarm blip, war-machine cabinet, no celebrity voice, 3 seconds"
+  },
+  {
+    "id": "judgment-ramp-01",
+    "folder": "judgment",
+    "type": "ramp",
+    "duration": 2,
+    "label": "Judgment ramp enter — steel",
+    "prompt": "Industrial pinball steel ramp enter, ball thundering up metal, war-machine cabinet, no voice, 2 seconds"
+  },
+  {
+    "id": "judgment-lock-01",
+    "folder": "judgment",
+    "type": "lock",
+    "duration": 2,
+    "label": "Judgment ball lock / magnet",
+    "prompt": "Pinball magnetic ball lock, steel ball slamming into a lock, industrial clank, war-machine, no voice, 2 seconds"
+  },
+  {
+    "id": "judgment-red-alert-01",
+    "folder": "judgment",
+    "type": "fx",
+    "duration": 3,
+    "label": "Judgment red alert (mode start)",
+    "prompt": "Short industrial red-alert klaxon for a pinball mode start, 1990s war-machine, no celebrity voice, no lyrics, 3 seconds"
+  },
+  {
+    "id": "judgment-jackpot-01",
+    "folder": "judgment",
+    "type": "award",
+    "duration": 4,
+    "label": "Judgment jackpot — payback",
+    "prompt": "Industrial pinball jackpot, heavy metal fanfare and alarm bells, payback hit, no celebrity voice, no lyrics, 4 seconds"
+  },
+  {
+    "id": "squish-mellow-flipper-01",
+    "folder": "squish-mellow",
+    "type": "flipper",
+    "duration": 2,
+    "label": "Squish Mellow flipper — soft plush bat",
+    "prompt": "Cute pinball flipper made of soft plush, squeaky marshmallow rubber slap, pastel kawaii arcade, no voice, 2 seconds"
+  },
+  {
+    "id": "squish-mellow-bumper-01",
+    "folder": "squish-mellow",
+    "type": "bumper",
+    "duration": 2,
+    "label": "Squish Mellow bumper — plush pop",
+    "prompt": "Cute plush pinball bumper, soft squeak and pop, marshmallow toy, pastel arcade, no voice, 2 seconds"
+  },
+  {
+    "id": "squish-mellow-saucer-01",
+    "folder": "squish-mellow",
+    "type": "saucer",
+    "duration": 2,
+    "label": "Squish Mellow saucer hug / kickout",
+    "prompt": "Cute pinball saucer kickout, soft hug then gentle pop, pastel plush machine, no voice, 2 seconds"
+  },
+  {
+    "id": "squish-mellow-drain-01",
+    "folder": "squish-mellow",
+    "type": "drain",
+    "duration": 3,
+    "label": "Squish Mellow drain — deflate",
+    "prompt": "Cute pinball drain, marshmallow deflate and sad little squeak, pastel arcade, no voice, 3 seconds"
+  },
+  {
+    "id": "squish-mellow-lamp-hug-01",
+    "folder": "squish-mellow",
+    "type": "lamp",
+    "duration": 2,
+    "label": "Squish Mellow hug-the-lamps rollover",
+    "prompt": "Cute pinball rolling over pastel letter lamps, soft squeaky ticks, plush frog cat chick toys, no voice, 2 seconds"
+  },
+  {
+    "id": "squish-mellow-slingshot-01",
+    "folder": "squish-mellow",
+    "type": "slingshot",
+    "duration": 2,
+    "label": "Squish Mellow plush slingshot",
+    "prompt": "Cute plush pinball slingshot, marshmallow rubber snap, pastel arcade, no voice, 2 seconds"
+  },
+  {
+    "id": "squish-mellow-extra-ball-01",
+    "folder": "squish-mellow",
+    "type": "award",
+    "duration": 3,
+    "label": "Squish Mellow extra ball — happy squeak",
+    "prompt": "Cute pinball extra ball award, happy marshmallow squeaks and a tiny pastel fanfare, no voice, no lyrics, 3 seconds"
+  },
+  {
+    "id": "squish-mellow-jackpot-01",
+    "folder": "squish-mellow",
+    "type": "award",
+    "duration": 4,
+    "label": "Squish Mellow jackpot — squish until flat",
+    "prompt": "Cute pinball jackpot, pastel bells and a big happy squish pop, kawaii arcade, no voice, no lyrics, 4 seconds"
+  }
+]

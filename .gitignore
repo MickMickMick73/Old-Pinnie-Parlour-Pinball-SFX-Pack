@@ -1,0 +1,6 @@
+generation-log.json
+__pycache__/
+*.pyc
+.DS_Store
+secrets/
+*.key

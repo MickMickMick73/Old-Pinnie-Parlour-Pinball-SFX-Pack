@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Old Pinnie Parlour — Pinball SFX Pack</title>
+  <style>
+    :root {
+      --bg: #120c0a;
+      --card: #1c1410;
+      --ink: #f4e6d4;
+      --mute: #b9a090;
+      --gold: #d4a24a;
+      --line: #3a2a22;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #2a1a12, var(--bg));
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    header {
+      padding: 2.2rem 1.4rem 1rem;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 0.3rem; font-size: 1.85rem; letter-spacing: 0.02em; }
+    .sub { color: var(--mute); margin: 0; }
+    a { color: var(--gold); }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      max-width: 980px;
+      margin: 0 auto 1rem;
+      padding: 0 1.4rem;
+    }
+    nav button {
+      background: #2a1d16;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.35rem 0.8rem;
+      cursor: pointer;
+      font: inherit;
+    }
+    nav button.active, nav button:hover { border-color: var(--gold); color: var(--gold); }
+    main { max-width: 980px; margin: 0 auto 4rem; padding: 0 1.4rem; }
+    section h2 {
+      margin: 1.8rem 0 0.6rem;
+      font-size: 1.25rem;
+      color: var(--gold);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.3rem;
+    }
+    .clip {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.4rem 1rem;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 0.7rem 0.9rem;
+      margin: 0.45rem 0;
+    }
+    .clip .id { font-family: Consolas, "Courier New", monospace; font-size: 0.82rem; color: var(--gold); }
+    .clip .label { margin: 0.15rem 0 0; }
+    .clip .type { font-size: 0.8rem; color: var(--mute); }
+    audio { width: min(280px, 42vw); height: 32px; }
+    .err { color: #e08070; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Old Pinnie Parlour — Pinball SFX Pack</h1>
+    <p class="sub">Every clip is named for what it is. Filter by cabinet, then press play.
+      Machines: <a href="https://theoldpinnieparlour.grok.me/">theoldpinnieparlour.grok.me</a></p>
+  </header>
+  <nav id="filters"></nav>
+  <main id="list"><p>Loading catalog.json…</p></main>
+  <script>
+    const NAMES = {
+      generic: "Generic arcade",
+      "old-pinnie": "The Old Pinnie",
+      "front-glass": "Front Glass",
+      "grok-special": "Grok Special",
+      judgment: "Judgment",
+      "squish-mellow": "Squish Mellow",
+    };
+    let clips = [];
+    let filter = "all";
+
+    function render() {
+      const main = document.getElementById("list");
+      const shown = clips.filter(c => filter === "all" || c.folder === filter);
+      const byFolder = {};
+      for (const c of shown) (byFolder[c.folder] ||= []).push(c);
+      main.innerHTML = "";
+      for (const folder of Object.keys(byFolder)) {
+        const sec = document.createElement("section");
+        sec.innerHTML = `<h2>${NAMES[folder] || folder} <span class="type">(${byFolder[folder].length})</span></h2>`;
+        for (const c of byFolder[folder]) {
+          const div = document.createElement("div");
+          div.className = "clip";
+          div.innerHTML = `
+            <div>
+              <div class="id">${c.file}</div>
+              <p class="label">${c.label}</p>
+              <div class="type">${c.type} · ${c.machine}</div>
+            </div>
+            <audio controls preload="none" src="${c.file}"></audio>`;
+          sec.appendChild(div);
+        }
+        main.appendChild(sec);
+      }
+      if (!shown.length) main.innerHTML = "<p class='err'>No clips in catalog yet. Run generate_pack.py.</p>";
+    }
+
+    function filters(folders) {
+      const nav = document.getElementById("filters");
+      const keys = ["all", ...folders];
+      nav.innerHTML = "";
+      for (const k of keys) {
+        const b = document.createElement("button");
+        b.textContent = k === "all" ? "All cabinets" : (NAMES[k] || k);
+        b.className = k === filter ? "active" : "";
+        b.onclick = () => { filter = k; [...nav.children].forEach(x => x.classList.remove("active")); b.classList.add("active"); render(); };
+        nav.appendChild(b);
+      }
+    }
+
+    fetch("catalog.json")
+      .then(r => r.json())
+      .then(data => {
+        clips = data.clips || [];
+        filters(data.folders || [...new Set(clips.map(c => c.folder))]);
+        render();
+      })
+      .catch(err => {
+        document.getElementById("list").innerHTML =
+          "<p class='err'>Could not load catalog.json (" + err + "). Open this file through a local server, not as a raw file:// page if the browser blocks fetch.</p>";
+      });
+  </script>
+</body>
+</html>
